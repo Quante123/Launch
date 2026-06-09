@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grova Deployer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+        
+        :root {
+            --bg: #0a0a0a;
+            --text: #ffffff;
+            --accent: #00ff9f;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            padding: 2rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #222;
+        }
+        
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-weight: 500;
+        }
+        
+        nav a:hover {
+            color: var(--accent);
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 8rem 0 6rem;
+        }
+        
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 4.8rem;
+            line-height: 1.05;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            color: #aaa;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            margin: 5rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .stat-number {
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        
+        .launch-modes, .features {
+            padding: 5rem 0;
+            background: #111;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.6rem;
+            margin-bottom: 3rem;
+        }
+        
+        .modes-grid, .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 2rem;
+        }
+        
+        .mode-card, .feature {
+            background: #1a1a1a;
+            padding: 2.8rem;
+            border-radius: 20px;
+            border: 1px solid #333;
+        }
+        
+        .mode-card h3, .feature h3 {
+            font-size: 1.9rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+        
+        .platforms {
+            padding: 5rem 0;
+        }
+        
+        .platform-logos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 4rem;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-top: 3rem;
+            opacity: 0.9;
+        }
+        
+        .cta {
+            text-align: center;
+            padding: 7rem 0;
+            background: linear-gradient(135deg, #00ff9f, #00cc7a);
+            color: #000;
+            margin: 4rem 0;
+            border-radius: 24px;
+        }
+        
+        button {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 1.1rem 3rem;
+            font-size: 1.25rem;
+            border-radius: 9999px;
+            cursor: pointer;
+            margin-top: 2rem;
+            font-weight: 600;
+        }
+        
+        .telegram-btn {
+            background: #229ED9;
+            margin-top: 1.5rem;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 4rem 0;
+            color: #666;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <div class="logo">Grova</div>
+            <nav>
+                <a href="#">Features</a>
+                <a href="#">Launch</a>
+                <a href="#">Pricing</a>
+                <a href="#">Docs</a>
+                <a href="https://t.me/devgrova" target="_blank">Telegram</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Grova Deployer</h1>
+            <p>Launch. Snipe. Dominate.<br>The ultimate platform for memecoins on Solana.</p>
+            
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">500K+</div>
+                    <div>Tokens Launched</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">$100M+</div>
+                    <div>Total Volume</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">1,000+</div>
+                    <div>Active Weekly Users</div>
+                </div>
+            </div>
+            
+            <button onclick="alert('Launch dashboard coming soon! 🚀')">Deploy Now</button>
+            <br><br>
+            <button class="telegram-btn" onclick="window.open('https://t.me/devgrova', '_blank')">Join Telegram →</button>
+        </div>
+    </section>
+
+    <section class="launch-modes">
+        <div class="container">
+            <h2 class="section-title">Launch Modes</h2>
+            <p style="text-align: center; color: #aaa; max-width: 700px; margin: 0 auto 3rem;">Choose how you launch. Every mode built for a different strategy.</p>
+            
+            <div class="modes-grid">
+                <div class="mode-card">
+                    <h3>Bundle</h3>
+                    <p>Bundle with your creator wallets in block 0 to secure initial supply.</p>
+                </div>
+                <div class="mode-card">
+                    <h3>Snipe</h3>
+                    <p>Automatically snipe your token with configurable delay, target block, slippage and priority fees.</p>
+                </div>
+                <div class="mode-card">
+                    <h3>LBS</h3>
+                    <p>Launch, Bundle, and Snipe in one powerful coordinated flow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="platforms">
+        <div class="container">
+            <h2 class="section-title">Works With</h2>
+            <div class="platform-logos">
+                Pump.fun &nbsp;•&nbsp; Bonk &nbsp;•&nbsp; BONKERS &nbsp;•&nbsp; LaunchLab &nbsp;•&nbsp; Bags &nbsp;•&nbsp; Printr
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Everything you need.<br>All in one place.</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>Multi-Platform Launch</h3>
+                    <p>Launch on Pump.fun, Bonk, BONKERS, Raydium, and more from one dashboard.</p>
+                </div>
+                <div class="feature">
+                    <h3>Advanced Sniper</h3>
+                    <p>Auto-snipe new launches with precision timing and priority fees.</p>
+                </div>
+                <div class="feature">
+                    <h3>Wallet Management</h3>
+                    <p>Full control over creator, bundle, and sniper wallets.</p>
+                </div>
+                <div class="feature">
+                    <h3>AutoTP & Boosts</h3>
+                    <p>Automated take-profits and volume/holder boost tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to launch?</h2>
+            <p style="font-size: 1.4rem;">Join the fastest growing deployer community.</p>
+            <button onclick="alert('Launch dashboard coming soon! 🚀')">Get Started Free</button>
+            <br><br>
+            <button class="telegram-btn" onclick="window.open('https://t.me/devgrova', '_blank')">Join Telegram Community →</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Grova Deployer. All rights reserved.</p>
+            <p style="margin-top: 1rem;">
+                <a href="https://t.me/devgrova" target="_blank" style="color: var(--accent); text-decoration: none;">Telegram</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
